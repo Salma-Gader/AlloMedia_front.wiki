@@ -13,7 +13,7 @@ Description : L'attribut path de la route spécifie le chemin d'URL correspondan
 # element :
 Description : L'attribut element de la route spécifie le composant à rendre lorsque l'URL correspond au chemin donné. Par exemple, element={} signifie que le composant Login sera rendu lorsque l'URL correspond au chemin spécifié.
 
-# AuthMiddleware :
+# verifySignUp:
 Description : AuthMiddleware est un composant personnalisé qui sert de middleware pour la route '/dashboard'. Il vérifie si l'utilisateur est authentifié avant de rendre le composant Index. Si l'utilisateur n'est pas authentifié, il est redirigé vers une page de connexion.
 
 # ToastContainer :
